@@ -1,4 +1,4 @@
-[![MasterHead](https://dresma.ai/wp-content/uploads/2022/02/Engineering-Manager-MERN-Stack.gif)
+[![MasterHead](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkF-Y4Gwo5CeBUC0xpZfEIH6wSe8G6Ri88uoO4or0dtg&s=10)
 
 <h1 align="center">Hi 👋, I'm Santhiya.K</h1>
 <h3 align="center">I'm a Full stack Web developer passionate about creating interactive single page applications and Knowledgeable in a wide range of programming languages.</h3>
